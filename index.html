@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Spesial 🎄</title>
+<meta name="claude:search" content="Halaman login dan dashboard bertema Natal dan musik dalam bahasa Indonesia. Berisi ucapan, kata penyemangat, pertanyaan refleksi, game tangkap hadiah, dan kuis Perjanjian Baru.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef5f1;--card:#fff;--ink:#17362d;--soft:#557067;--accent:#a8294b;--on:#fff;--gold:#e3a72f;--line:#cddfd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f211c;--card:#17302a;--ink:#eaf5ef;--soft:#a6c2b7;--accent:#f08aa3;--on:#2b0812;--line:#2d4c42}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f211c;--card:#17302a;--ink:#eaf5ef;--soft:#a6c2b7;--accent:#f08aa3;--on:#2b0812;--line:#2d4c42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Nunito,system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:24px 16px 48px}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.25;margin:0 0 12px}
+.keys{height:34px;border:1px solid var(--line);border-radius:6px;margin-bottom:20px;background:repeating-linear-gradient(90deg,transparent 0 39px,#8aa 39px 40px),#fff;position:relative;overflow:hidden}
+.keys:after{content:"";position:absolute;inset:0 0 40%;background:repeating-linear-gradient(90deg,transparent 0 28px,#14201d 28px 52px,transparent 52px 68px,#14201d 68px 92px,transparent 92px 160px)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+label{display:block;font-weight:700;margin-top:12px}
+input,textarea{width:100%;padding:12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+button{font:700 15px Nunito,system-ui,sans-serif;padding:11px 16px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:var(--on);cursor:pointer;margin:6px 4px 0 0}
+button.alt{background:transparent;color:var(--accent)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;margin-bottom:14px}
+.err{color:var(--accent);font-weight:700;min-height:1.5em}
+.opt{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border-color:var(--line);border-radius:10px}
+.opt.on{border-color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold)}
+.prompt{border:2px dashed var(--gold);border-radius:14px;padding:18px;margin:12px 0;font-weight:700}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<div class="keys" aria-hidden="true"></div>
+
+<section id="login" class="box">
+<h1>Ada ruang kecil buat kamu 🎁</h1>
+<p>Masuk dulu ya. Special access only.</p>
+<form id="form">
+<label for="u">User Name</label><input id="u" autocomplete="off" required>
+<label for="p">Password</label><input id="p" type="password" required>
+<p class="err" id="err" role="alert"></p>
+<button>Masuk</button>
+<button type="button" class="alt" id="peek">Lihat password</button>
+</form>
+</section>
+
+<div id="dash" hidden>
+<h1>Hi, Sarah! ✨</h1>
+<p>Welcome to your own little stage. Pilih kartunya, santai aja.</p>
+<nav id="nav"></nav>
+
+<section class="box card">
+<h2>🎄 Merry Christmas & Happy New Year</h2>
+<p>Merry Christmas, Sarah! Semoga Natal kali ini bikin hati kamu hangat, rumah penuh damai, dan ada banyak alasan kecil buat senyum.</p>
+<p>Kiranya kasih, damai, dan sukacita Natal memenuhi hatimu dan keluargamu. Semoga Tuhan Yesus selalu menyertai setiap langkahmu. ✨</p>
+<p>Happy New Year 2027! Kiranya tahun yang baru penuh berkat, kesehatan, dan kabar baik. Semoga doa-doamu dijawab pada waktu terbaik-Nya, dan kamu selalu punya alasan untuk tersenyum.</p>
+<p>Tuhan memberkati kamu, Sarah. Have a blessed Christmas and a joyful New Year! 🎄🎉</p>
+</section>
+
+<section class="box card">
+<h2>🌈 Good Vibes & Happy Words</h2>
+<p>Fakta yang perlu kamu tahu: you’re seriously cool, Sarah.</p>
+<p>🎤 Kamu keren di dunia nyanyi. Berani naik panggung, bawain lagu pakai hati, and you own it.</p>
+<p>🏆 Kamu keren di arena lomba. Sering ikut dan bisa menang itu bukti latihan dan bakatmu nyata.</p>
+<p>🎹 Kamu keren soal alat musik. Rasa penasaranmu buat kenal banyak instrumen itu langka, lho.</p>
+<p>🎶 Kamu keren karena serius sama hal yang kamu suka. Passion kamu kelihatan, and it’s inspiring.</p>
+<div class="prompt" id="boost">Butuh suntikan semangat? Pencet tombolnya!</div>
+<button id="boostBtn">Kasih aku semangat</button>
+</section>
+
+<section class="box card">
+<h2>📝 2026 Reflection Prompts</h2>
+<p>Jawab sesukamu. Tulisanmu cuma disimpan di browser perangkat ini.</p>
+<div id="refl"></div>
+</section>
+
+<section class="box card">
+<h2>🎮 Pilih Game Kamu</h2>
+<div id="menu"><button data-g="0">🎁 Christmas Catch</button><button data-g="1" class="alt">🎹 Ikuti Nada</button><button data-g="2" class="alt">🃏 Kartu Kembar</button></div>
+<div class="gm">
+<h2>🎁 Christmas Catch</h2>
+<p>Geser jarimu (atau mouse / tombol panah) buat tangkap 🎵 +1, 🎁 +3, dan ⭐ +5. Santai, nggak ada game over. Waktunya 30 detik!</p>
+<canvas id="cv" width="320" height="400" tabindex="0" style="width:100%;max-width:360px;display:block;margin:auto;background:#17362d;border-radius:14px;touch-action:none"></canvas>
+<div class="prompt" id="msg" aria-live="polite">Ready, superstar? Pencet Main!</div>
+<button id="play">Main</button>
+</div>
+<div class="gm" hidden>
+<h2>🎹 Ikuti Nada</h2>
+<p>Dengarkan urutan nadanya, lalu pencet dengan urutan yang sama. Tiap ronde tambah satu nada.</p>
+<div id="pads"></div>
+<div class="prompt" id="smsg" aria-live="polite">Test telinga musikmu!</div>
+<button id="sgo">Mulai</button>
+</div>
+<div class="gm" hidden>
+<h2>🃏 Kartu Kembar</h2>
+<p>Buka dua kartu dan cari pasangan yang sama.</p>
+<div id="grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px"></div>
+<div class="prompt" id="mmsg" aria-live="polite"></div>
+<button id="mgo">Acak ulang</button>
+</div>
+</section>
+
+<section class="box card">
+<h2>📖 Kuis Perjanjian Baru</h2>
+<p>Seberapa ingat kamu cerita tentang Tuhan Yesus? Pilih dulu, kunci jawabannya ada di paling bawah.</p>
+<div id="quiz"></div>
+<button id="show">Buka kunci jawaban</button>
+<div id="key" hidden></div>
+</section>
+
+<button class="alt" id="snd">🔔 Putar musik Natal</button>
+<button class="alt" id="out">Keluar</button>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const norm=s=>s.trim().replace(/\s+/g,' ').toLowerCase();
+$('form').onsubmit=e=>{e.preventDefault();
+if(norm($('u').value)==='sarah yolanda margareth sirait'&&norm($('p').value)==='cuman 1 orang didunia'){$('login').hidden=true;$('dash').hidden=false;$('err').textContent='';show(0);music(true);scrollTo(0,0)}
+else $('err').textContent='User Name atau Password belum cocok. Cek ejaannya, lalu coba lagi.'};
+$('peek').onclick=()=>{const t=$('p').type==='password';$('p').type=t?'text':'password';$('peek').textContent=t?'Sembunyikan password':'Lihat password'};
+let ac,loop;
+const N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99};
+const song='E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 F1 F1 F1.5 F.5 F1 E1 E1 E.5 E.5 E1 D1 D1 E1 D2 G2'.split(' ');
+function jingle(){let t=ac.currentTime+.05;for(const s of song){const d=s.slice(1)*.28;
+[[1,.16],[2,.05]].forEach(([m,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=N[s[0]]*m;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d*.95);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)});t+=d}
+loop=setTimeout(jingle,(t-ac.currentTime+1)*1000)}
+function music(on){clearTimeout(loop);if(ac){ac.close();ac=null}
+if(on){try{ac=new (window.AudioContext||window.webkitAudioContext)();ac.resume();jingle()}catch(e){ac=null}}
+$('snd').textContent=ac?'🔇 Matikan musik':'🔔 Putar musik Natal'}
+$('snd').onclick=()=>music(!ac);
+$('out').onclick=()=>{music(false);$('dash').hidden=true;$('login').hidden=false;$('form').reset();scrollTo(0,0)};
+
+const cards=[...document.querySelectorAll('.card')],tabs=['Ucapan','Good Vibes','Refleksi','Game','Kuis'].map((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>show(i);$('nav').append(b);return b});
+function show(n){cards.forEach((c,i)=>{c.hidden=i!==n;tabs[i].className=i===n?'':'alt';tabs[i].setAttribute('aria-pressed',i===n)})}
+
+const pick=(a,el)=>{let t;do t=a[Math.random()*a.length|0];while(t===el.textContent);el.textContent=t};
+const boosts=['You did great this year. Serius! 🌟','Gugup itu tandanya kamu peduli. Tarik napas, lalu shine.','Suaramu bisa jadi alasan orang lain merasa lebih baik.','Pelan-pelan juga progress. Keep going, Sar!','Ada yang diam-diam bangga sama kamu. Just saying. 😌'];
+$('boostBtn').onclick=()=>pick(boosts,$('boost'));
+const cv=$('cv'),cx=cv.getContext('2d'),kinds=[['🎵',1],['🎵',1],['🎵',1],['🎁',3],['⭐',5]];
+let px=160,items=[],score=0,best=0,run=0,left=0,last=0,gap=0;
+try{best=+localStorage.getItem('best')||0}catch(e){}
+function draw(){cx.clearRect(0,0,320,400);cx.textAlign='center';cx.font='30px serif';
+items.forEach(i=>cx.fillText(i.k[0],i.x,i.y));cx.font='44px serif';cx.fillText('🧺',px,385);
+cx.fillStyle='#fff';cx.font='700 16px sans-serif';cx.fillText('Skor '+score+'   Waktu '+Math.ceil(left)+'   Best '+best,160,24)}
+function tick(now){if(!cv.offsetParent){run=0;$('play').hidden=false;$('msg').textContent='Game dihentikan. Pencet Main buat mulai lagi.';return}
+const d=Math.min((now-last)/1000,.05);last=now;left=Math.max(0,left-d);gap-=d;
+if(gap<=0){items.push({x:25+Math.random()*270,y:40,k:kinds[Math.random()*kinds.length|0]});gap=.55}
+items=items.filter(i=>{i.y+=170*d;if(i.y>350&&i.y<395&&Math.abs(i.x-px)<38){score+=i.k[1];return false}return i.y<420});
+draw();if(left>0){run=requestAnimationFrame(tick);return}
+run=0;best=Math.max(best,score);try{localStorage.setItem('best',best)}catch(e){}
+draw();$('play').hidden=false;$('play').textContent='Main lagi';
+$('msg').textContent='Yeay! Skor kamu '+score+'. '+(score>=60?'Superstar banget! 🌟':score>=30?'Keren, Sarah! 🎉':'Cute effort! Kamu tetap juara. 💖')}
+$('play').onclick=()=>{if(run)return;items=[];score=0;left=30;gap=0;px=160;last=performance.now();$('play').hidden=true;$('msg').textContent='Tangkap semuanya!';cv.focus({preventScroll:true});run=requestAnimationFrame(tick)};
+const gms=[...document.querySelectorAll('.gm')],gbs=[...document.querySelectorAll('#menu button')];
+gbs.forEach((b,n)=>b.onclick=()=>{gms.forEach((g,i)=>{g.hidden=i!==n;gbs[i].className=i===n?'':'alt'})});
+
+const pads=['Do','Re','Mi','Sol'].map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.className='alt';b.style.cssText='width:calc(50% - 8px);height:72px;border-radius:14px';b.onclick=()=>tap(i);$('pads').append(b);return b});
+let seq=[],pos=0,busy=true,sc,sid=0;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function light(i){try{sc=sc||new (window.AudioContext||window.webkitAudioContext)();sc.resume();const o=sc.createOscillator(),g=sc.createGain(),t=sc.currentTime;o.frequency.value=[523,587,659,784][i];g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.4);o.connect(g).connect(sc.destination);o.start();o.stop(t+.4)}catch(e){}
+pads[i].className='';setTimeout(()=>pads[i].className='alt',300)}
+async function round(){const id=sid;busy=true;seq.push(Math.random()*4|0);pos=0;$('smsg').textContent='Ronde '+seq.length+': dengerin dulu…';await wait(700);
+for(const i of seq){if(id!==sid||!$('pads').offsetParent)break;light(i);await wait(550)}
+if(id!==sid)return;if(!$('pads').offsetParent){$('smsg').textContent='Pencet Mulai buat main lagi.';return}busy=false;$('smsg').textContent='Giliran kamu!'}
+function tap(i){if(busy)return;light(i);if(i!==seq[pos]){busy=true;$('smsg').textContent='Nice try! Kamu ingat '+(seq.length-1)+' nada. Coba lagi, yuk 🎶';return}
+if(++pos===seq.length){busy=true;const id=sid;setTimeout(()=>{if(id===sid)round()},500)}}
+$('sgo').onclick=()=>{music(false);sid++;seq=[];round()};
+
+function deal(){const icons=['🎤','🎹','🎸','🎻','🎄','🎁'];const d=[...icons,...icons].sort(()=>Math.random()-.5);let open=[],found=0,moves=0;
+$('grid').textContent='';$('mmsg').textContent='Ayo cari 6 pasang!';
+d.forEach(ic=>{const b=document.createElement('button');b.className='opt';b.style.cssText='margin:0;height:70px;text-align:center;font-size:28px';b.textContent='❓';
+b.onclick=()=>{if(open.length>1||b.textContent!=='❓')return;b.textContent=ic;open.push(b);if(open.length<2)return;moves++;
+if(open[0].textContent===open[1].textContent){open=[];found++;$('mmsg').textContent=found<6?'Yes! Ketemu satu pasang ✨':'Yeay, semua ketemu dalam '+moves+' langkah! Kamu keren 🌟'}
+else setTimeout(()=>{open.forEach(c=>c.textContent='❓');open=[]},700)};
+$('grid').append(b)})}
+$('mgo').onclick=deal;deal();
+
+const move=x=>px=Math.max(22,Math.min(298,x));
+cv.onpointerdown=cv.onpointermove=e=>{const r=cv.getBoundingClientRect();move((e.clientX-r.left)*320/r.width)};
+cv.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(px+(e.key==='ArrowLeft'?-28:28))}};
+draw();
+
+['Momen apa di 2026 yang paling bikin kamu senyum?','Lomba nyanyi mana yang paling berkesan? Apa ceritanya, menang atau belum?','Alat musik atau teknik apa yang kamu eksplor tahun ini?','Hal baru apa yang berani kamu coba?','Satu hal yang mau kamu bilang ke dirimu buat 2027?'].forEach((q,i)=>{
+const l=document.createElement('label'),t=document.createElement('textarea');l.textContent=q;l.htmlFor=t.id='r'+i;t.rows=3;
+try{t.value=localStorage.getItem(t.id)||''}catch(e){}
+t.oninput=()=>{try{localStorage.setItem(t.id,t.value)}catch(e){}};$('refl').append(l,t)});
+
+const Q=[
+['Di kota mana Tuhan Yesus lahir?',['Nazaret','Betlehem','Yerusalem'],1,'Matius 2:1. Ia lahir di Betlehem, lalu dibesarkan di Nazaret.'],
+['Mukjizat pertama Yesus di Kana adalah…',['Air menjadi anggur','Meredakan badai','Menyembuhkan orang buta'],0,'Yohanes 2:1–11, di sebuah pesta perkawinan.'],
+['Lima ribu orang diberi makan dengan…',['Tujuh roti, tiga ikan','Dua roti, lima ikan','Lima roti, dua ikan'],2,'Matius 14:13–21. Sisanya masih dua belas bakul.'],
+['Siapa yang menolong korban perampokan dalam perumpamaan Yesus?',['Seorang imam','Orang Samaria','Orang Lewi'],1,'Lukas 10:25–37. Pelajarannya: jadilah sesama bagi siapa pun.'],
+['Siapa yang memanjat pohon demi melihat Yesus?',['Zakheus','Nikodemus','Bartimeus'],0,'Lukas 19:1–10. Zakheus berbadan pendek, lalu hidupnya berubah.'],
+['Siapa murid yang sempat berjalan di atas air?',['Yohanes','Tomas','Petrus'],2,'Matius 14:28–31. Ia mulai tenggelam saat takut, dan Yesus menolongnya.'],
+['“Berbahagialah orang yang membawa damai, karena mereka akan disebut…”',['terang dunia','anak-anak Allah','garam dunia'],1,'Matius 5:9, bagian dari Khotbah di Bukit.']];
+Q.forEach(([q,o,a,why],i)=>{
+const d=document.createElement('div');d.innerHTML=`<p><b>${i+1}. ${q}</b></p>`;
+o.forEach((x,j)=>{const b=document.createElement('button');b.className='opt';b.textContent='ABC'[j]+'. '+x;b.onclick=()=>{d.querySelectorAll('.opt').forEach(n=>n.classList.remove('on'));b.classList.add('on')};d.append(b)});
+$('quiz').append(d);
+$('key').insertAdjacentHTML('beforeend',`<p><b>${i+1}. ${'ABC'[a]}. ${o[a]}</b><br>${why}</p>`)});
+$('show').onclick=()=>{const k=$('key');k.hidden=!k.hidden;$('show').textContent=k.hidden?'Buka kunci jawaban':'Tutup kunci jawaban'};
+</script>
+</body>
+</html>
